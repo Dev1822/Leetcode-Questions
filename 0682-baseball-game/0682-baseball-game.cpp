@@ -25,7 +25,6 @@ public:
         }
         while(!st.empty()){
             score+=st.top();
-            cout<<score<<endl;
             st.pop();
         }
         return score;
