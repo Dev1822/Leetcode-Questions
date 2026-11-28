@@ -1,16 +1,18 @@
 class Solution {
 public:
     string removeStars(string s) {
-        string res="";
-        for(char i : s){
+        vector <char> arr={};
+        for(char i :s){
             if(i=='*'){
-                if(res.size()>0){
-                    res.pop_back();
-                }
+                arr.pop_back();
             }
             else{
-                res+=i;
+                arr.push_back(i);
             }
+        }
+        string res="";
+        for(char i : arr){
+            res+=i;
         }
         return res;
     }
