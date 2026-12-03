@@ -1,22 +1,28 @@
 class Solution {
 public:
-    vector<int> separateDigits(vector<int>& nums,vector<int> ans={},int i=0) {
-        if(i==nums.size()) return ans;
-        int num=nums[i];
-        if(num>=10){
-            vector <int> temp={};
-            while(num>0){
-                temp.push_back(num%10);
-                num=num/10;
+    void separate(vector<int>& nums, vector<int>& ans, int i) {
+        if(i == nums.size()) return;
+        int num = nums[i];
+        if(num >= 10) {
+            vector<int> temp;
+            while(num > 0) {
+                temp.push_back(num % 10);
+                num /= 10;
             }
-            for(int i=temp.size()-1;i>=0;i--){
-                ans.push_back(temp[i]);
+            reverse(temp.begin(), temp.end());
+            for(int digit : temp) {
+                ans.push_back(digit);
             }
         }
-        else{
+        else {
             ans.push_back(num);
         }
-        i++;
-        return separateDigits(nums,ans,i);
+        separate(nums, ans, i + 1);
+    }
+
+    vector<int> separateDigits(vector<int>& nums) {
+        vector<int> ans;
+        separate(nums, ans, 0);
+        return ans;
     }
 };
