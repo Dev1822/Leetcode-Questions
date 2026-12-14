@@ -385,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dev1822/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Dev1822/Leetcode-Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dev1822/Leetcode-Questions/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/Dev1822/Leetcode-Questions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Dev1822/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Dev1822/Leetcode-Questions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Dev1822/Leetcode-Questions/tree/master/0326-power-of-three) |
