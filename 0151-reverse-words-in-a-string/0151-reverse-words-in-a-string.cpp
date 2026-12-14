@@ -1,33 +1,27 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        list <string> arr={};
-        int length=s.size();
-        string x="";
-        int start=0;
-        while(s[start]==' '){
-            start++;
-        }
-        while(s[length-1]==' '){
-            length--;
-        }
-        for(int i=start;i<length;i++){
-            if(s[i]==' '){
-                if(i==length-1 || s[i+1]!=' '){
-                    arr.push_front(x);
-                    arr.push_front(" ");
-                    x="";
+        vector<string> arr={};
+        string word="";
+        for(char i : s){
+            if(i==' '){
+                if(word!=""){
+                    arr.push_back(word);
+                    word="";
                 }
             }
             else{
-                x+=s[i];
+                word+=i;
             }
         }
-        arr.push_front(x);
-        string res="";
-        for(string i : arr){
-            res+=i;
+        if(word!=""){
+            arr.push_back(word);
         }
+        string res="";
+        for(int i=arr.size()-1;i>0;i--){
+            res+=arr[i]+' ';
+        }
+        res+=arr[0];
         return res;
     }
 };
