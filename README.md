@@ -1098,6 +1098,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Dev1822/Leetcode-Questions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dev1822/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Quicksort
 |  |
@@ -1123,6 +1124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Tree
@@ -1132,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dev1822/Leetcode-Questions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Search Tree
@@ -1147,5 +1150,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0101-symmetric-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Dev1822/Leetcode-Questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dev1822/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
