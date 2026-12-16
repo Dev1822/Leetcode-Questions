@@ -7,7 +7,6 @@ public:
         while(i<=j){
             int middle=(i+j)/2;
             if(letters[middle]>target){
-                cout<<letters[middle]<<endl;
                 if(letters[middle]<min || min==letters[0]){
                     min=letters[middle];
                 }
